@@ -9,7 +9,7 @@
 iOS Developer with 6 years of experience.
 
 ## My Projects
-- 💰 **[ExpensesTracker](https://github.com/amantai-abdyshev/Expenses-Tracker)** - Simple and native iOS app for tracking your daily expenses.
+- 💰 **[ExpensesTracker (in-progress)](https://github.com/amantai-abdyshev/Expenses-Tracker)** - Simple and native iOS app for tracking your daily expenses.
 - 🤖 **[OTPMagic](https://github.com/amantai-abdyshev/OTP_Magic)** - Telegram bot app that generates TOTP using secret that you send to it.
 
  ## Links
